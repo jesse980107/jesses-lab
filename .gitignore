@@ -1,0 +1,8 @@
+# Only publish the guide and numbered prompts.
+/*
+!/.gitignore
+!/README.md
+!/[0-9][0-9][0-9]-*/
+/*/*
+!/[0-9][0-9][0-9]-*/prompt.txt
+!/[0-9][0-9][0-9]-*/README.md
